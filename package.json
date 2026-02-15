@@ -1,0 +1,14 @@
+{
+  "name": "safe-reels-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "services/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:api": "npm --workspace @safereels/api run dev",
+    "start:parent": "npm --workspace @safereels/parent-mobile run start",
+    "start:child": "npm --workspace @safereels/child-mobile run start"
+  }
+}
